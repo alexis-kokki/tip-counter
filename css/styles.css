@@ -1,0 +1,152 @@
+*{
+  box-sizing:border-box;
+}
+body{
+  margin:0;
+  background:#101815;
+  color:#f0f5f2;
+  font:16px system-ui;
+}
+main{
+  max-width:560px;
+  margin:auto;
+  padding:16px 16px 90px;
+}
+h1{
+  font-size:24px;
+}
+h2{
+  font-size:18px;
+}
+section{
+  background:#1b2822;
+  border-radius:18px;
+  padding:16px;
+  margin:12px 0;
+}
+button,input,select{
+  font:inherit;
+  border:1px solid #52655a;
+  border-radius:12px;
+  padding:12px;
+  background:#24372c;
+  color:inherit;
+  min-height:48px;
+}
+button{
+  cursor:pointer;
+}
+button:disabled{
+  opacity:.4;
+}
+input{
+  min-width:0;
+  max-width:100%;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:8px;
+}
+.row{
+  display:flex;
+  gap:8px;
+  align-items:center;
+  flex-wrap:wrap;
+}
+.row input{
+  flex:1;
+}
+.big{
+  font-size:42px;
+  font-weight:750;
+  color:#6ee7a0;
+  text-align:center;
+}
+.center{
+  text-align:center;
+}
+.primary{
+  background:#15803d;
+  width:100%;
+  margin-top:10px;
+  font-weight:bold;
+}
+nav{
+  position:fixed;
+  bottom:0;
+  left:0;
+  right:0;
+  display:flex;
+  background:#17241c;
+  padding:8px 4px max(8px,env(safe-area-inset-bottom));
+  justify-content:center;
+}
+nav button{
+  flex:1;
+  max-width:140px;
+  padding:8px 2px;
+  font-size:13px;
+}
+.cal{
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  gap:4px;
+}
+.cal button{
+  padding:4px;
+  font-size:12px;
+  min-height:58px;
+}
+.selected{
+  outline:2px solid #6ee7a0;
+}
+.record{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  border-bottom:1px solid #435348;
+  padding:8px 0;
+}
+.record span{
+  flex:1;
+}
+.record button{
+  padding:8px;
+  font-size:13px;
+}
+small{
+  color:#a7b9ae;
+}
+body.light{
+  background:#f2f6f3;
+  color:#17241c;
+}
+body.light section,body.light nav,body.light button,body.light input,body.light select{
+  background:#e1ebe4;
+  color:#17241c;
+}
+body.light .big{
+  color:#16713a;
+}
+body.light small{
+  color:#52655a;
+}
+bar{
+  display:block;
+  background:#15803d;
+  height:9px;
+  border-radius:8px;
+}
+dialog{
+  background:#1b2822;
+  color:white;
+  border:1px solid #52655a;
+  border-radius:16px;
+  max-width:90vw;
+}
+dialog input{
+  display:block;
+  margin:8px 0;
+  width:100%;
+}
